@@ -1,6 +1,15 @@
-# AI Content Studio v1
+# AGENT CHATTING SYSTEM POWERED BY MCP AND AZURE OPENAI
+
+
 
 A modern MCP (Model Context Protocol) agent platform that allows users to create, configure, and chat with AI agents powered by various MCP tools.
+
+## DEMO VIDEOS
+[mcpstudio.webm](https://github.com/user-attachments/assets/f4ee72d5-04dd-4315-b12d-3ec9e770b95c)
+
+## CREATE INSTA POST VIA MCP CHAT AGENT
+[ezgif-5096a0075bd78c.webm](https://github.com/user-attachments/assets/78c6b25c-fe3a-4ac6-a0d0-9954a4f90333)
+
 
 ## 🚀 Features
 
